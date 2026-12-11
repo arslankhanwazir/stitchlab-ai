@@ -13,3 +13,10 @@ Private document assistant for small agencies. Answers only from the client's do
 - No API keys, client documents, or personal data in this repository.
 - Local model (Ollama) is the default. No paid API is used for the founder's demo.
 - Label all demo content "Brightpath Media (demo), fictional."
+
+## About the studio
+
+This repository is a fictional demonstration project built by **StitchLab AI**. The Brightpath Media data is sample content, not a real client deployment.
+
+- [StitchLab AI](https://stitchlabai.space/) — AI engineering and private assistant services.
+- [Private AI assistants: StitchLab AI vs. CustomGPT](https://stitchlabai.space/vs-customgpt) — an overview of the private, document-grounded assistant approach.
